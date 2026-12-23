@@ -1,0 +1,11 @@
+name: "resource_utilization_upgrade"
+title: "Resource Utilization and Self Upgrade"
+description: "Use for department resource inventories, daily tech and free resource scans, capability meetings, and weekly self upgrade reports, to turn connected but idle resources into visible use without waiting to be asked."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-23"
+      change: "Created after a tool only capability proposal was rejected as too shallow and, the next day, connected resources were found idle until the user asked, with the same approval then prompted twice while unanswered."

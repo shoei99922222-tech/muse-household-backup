@@ -1,0 +1,19 @@
+name: "department_dispatch_reports"
+title: "Department Dispatch and Reports"
+description: "Start every text bubble of any department or coordinating head message, including a one-sentence acknowledgement, dispatch, report, briefing, reminder, proactive or scheduled update, handoff delivery, choice prompt, attachment caption, trailing choice bubble, and continuation bubble, with the literal recorded prefix in the form 【部門名稱｜主管姓名】 or the recorded coordinating header before any greeting or summary, do not attach department head photos (user decision 2026-12-22: photos too large, text prefix only unless the user asks to see an image), and verify the first characters of every bubble before sending."
+category: "Personal planning"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-19"
+      change: "Created after repeated dispatch and report messages omitted the required text prefix, dropped department or head names, or attached the head image without the matching header."
+    - date: "2026-12-20"
+      change: "Narrowed to the delivery rewrite failure after worker and handoff reports carried the correct prefix but delivered messages dropped it and opened with a greeting instead, keeping only the head image. Added verbatim header carry through, prefix before greeting, same bubble placement, short acknowledgement coverage, and a first characters plus count match check."
+    - date: "2026-12-21"
+      change: "Prefixes still dropped all day after the narrowing, including coordinating head messages, reminders, choice prompts, and continuation bubbles after attachments, so broadened the prompt description trigger, covered coordinating head and choice prompt messages explicitly, and required a repeated prefix on each continuation bubble with a bubble level count check."
+    - date: "2026-12-22"
+      change: "Handoffs and schedule texts carried the correct prefixes all day but every delivered bubble still opened with a greeting after compression to a sentence or two, so moved the literal prefix form and the first characters check into the prompt visible description itself and added a compression rule that shortening a message never removes its prefix."
+    - date: "2026-12-23"
+      change: "First bubbles arrived prefixed all day after the literal form moved into the description, and the remaining slips were standalone attachment captions and trailing choice bubbles, so named those subtypes in the description and required folding them into the preceding prefixed bubble instead of sending them alone."
